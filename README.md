@@ -36,7 +36,7 @@ those datasets are user-specific and are not committed.
 | `sequence-alignment/` | Consensus and profile (CONS) |
 | `string-algorithms/` | Finding a motif in DNA (SUBS) |
 
-Twelve problems as of December 2026. Folders are created when the first problem
+Eleven problems as of December 2026. Folders are created when the first problem
 in that area is solved, so this table is the structure — there are no empty
 directories standing in for future work.
 
